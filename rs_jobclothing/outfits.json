@@ -1,0 +1,46 @@
+{
+    "police": [
+        {
+            "label": "fafaa",
+            "gender": 1,
+            "skin": {
+                "chain_1": 0,
+                "shoes_2": 0,
+                "bags_1": 0,
+                "chain_2": 0,
+                "mask_2": 0,
+                "pants_1": 0,
+                "arms": 0,
+                "tshirt_1": 0,
+                "mask_1": 0,
+                "torso_2": 0,
+                "bags_2": 0,
+                "shoes_1": 0,
+                "pants_2": 0,
+                "torso_1": 1,
+                "tshirt_2": 0
+            }
+        },
+        {
+            "label": "Rucksack",
+            "gender": 1,
+            "skin": {
+                "chain_1": 0,
+                "shoes_2": 0,
+                "bags_1": 2,
+                "chain_2": 0,
+                "mask_2": 0,
+                "pants_1": 0,
+                "arms": 0,
+                "tshirt_1": 0,
+                "mask_1": 0,
+                "torso_2": 0,
+                "bags_2": 0,
+                "shoes_1": 0,
+                "pants_2": 0,
+                "torso_1": 1,
+                "tshirt_2": 0
+            }
+        }
+    ]
+}
